@@ -96,7 +96,7 @@ Petrocount reports ±2σ (about 95 % confidence). For grain counting it uses the
 **Between-photo error.** Cuttings and patchy sections differ from photo to photo, so the counting error alone is too optimistic. Petrocount treats each photo as a cluster and uses the ratio estimator (Cochran 1977). With k photos, nᵢ points on photo i, its percentage pᵢ, and the pooled percentage p:
 
 ```math
-\operatorname{Var}(p) = \frac{1}{k(k-1)} \sum_{i=1}^{k} \left(\frac{n_i}{\bar n}\right)^2 (p_i - p)^2
+\mathrm{Var}(p) = \frac{1}{k(k-1)} \sum_{i=1}^{k} \left(\frac{n_i}{\bar n}\right)^2 (p_i - p)^2
 ```
 
 The report shows ±2 SE = ±2√Var(p) beside the counting error.
