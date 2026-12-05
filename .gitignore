@@ -1,0 +1,8 @@
+# keep lab data out of the repository
+*.petrocount
+!demo/*.petrocount
+*.rck
+*.tif
+*.tiff
+Thumbs.db
+.DS_Store
